@@ -1,3 +1,5 @@
+> **Moved to uno-lab.** This project now lives in the `FriendSonar/` folder of [noknowscode/uno-lab](https://github.com/noknowscode/uno-lab/tree/main/FriendSonar) (private). This repository is archived and kept for its history.
+
 # FriendSonar
 
 A "find my friends" app with a retro submarine sonar look: friends appear as contacts on an animated radar sweep, with a contact list, a friend detail panel and a CRT scan-line overlay.
